@@ -1,0 +1,10 @@
+pyproject.toml
+requirements.lock
+requirements-dev.lock
+*.py
+src/
+tests/
+Dockerfile
+Makefile
+.venv/
+out/

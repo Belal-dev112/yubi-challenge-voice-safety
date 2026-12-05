@@ -1,5 +1,7 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "buildCommand": "python3 -m pip install --require-hashes --only-binary=:all: -r requirements.lock && PYTHONPATH=src OMP_NUM_THREADS=1 python3 -m voiceguard demo --out out",
-  "outputDirectory": "out"
+  "framework": null,
+  "installCommand": "",
+  "buildCommand": "",
+  "outputDirectory": "public"
 }
