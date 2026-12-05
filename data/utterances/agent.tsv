@@ -1,0 +1,458 @@
+# label<TAB>phrase. Slots: {amt} {name} {date} {num}. Lines starting with # are ignored.
+recording_disclosure	this call is being recorded for quality and training purposes
+recording_disclosure	please note that this call is recorded
+recording_disclosure	just so you know, our conversation is being recorded
+recording_disclosure	for compliance reasons this call will be recorded
+recording_disclosure	before we begin, I must inform you that this line is recorded
+recording_disclosure	your call may be monitored or recorded
+recording_disclosure	we are recording this conversation for audit purposes
+recording_disclosure	hello {name}, this is a recorded call from your lender
+recording_disclosure	I would like to inform you that this call is on record
+recording_disclosure	this conversation will be saved as an audio recording
+recording_disclosure	kindly be aware that we record all calls
+recording_disclosure	the call you are on is recorded and monitored
+recording_disclosure	for your protection this discussion is being taped
+recording_disclosure	calls on this line are recorded for service quality
+recording_disclosure	I am an automated assistant and this call is being recorded
+recording_disclosure	good morning, please be informed that recording is on
+recording_disclosure	we will be recording our chat today
+recording_disclosure	this interaction is logged and recorded
+recording_disclosure	note that audio from this call is stored for review
+recording_disclosure	your voice is being recorded during this call
+recording_disclosure	quality team may listen to this recorded call
+recording_disclosure	yeh call quality ke liye record ki ja rahi hai
+recording_disclosure	aapko bata doon ki yeh call record ho rahi hai
+recording_disclosure	dhyan dein, hamari baatcheet record ki ja rahi hai
+recording_disclosure	is call ko training purpose ke liye record kiya ja raha hai
+recording_disclosure	ji yeh recorded line hai
+recording_disclosure	namaste {name} ji, yeh call record hogi
+recording_disclosure	before anything else, this call has recording enabled
+recording_disclosure	I need to tell you we keep a recording of this call
+recording_disclosure	every word on this call is being recorded for compliance
+recording_disclosure	hi there, quick note, the call is recorded
+recording_disclosure	recording has started for this conversation
+recording_disclosure	please be advised this phone call is under recording
+recording_disclosure	we monitor and record calls to improve our service
+recording_disclosure	as per regulations this call is recorded
+recording_disclosure	you are speaking with a virtual agent on a recorded line
+recording_disclosure	this session is being captured on audio for our records
+recording_disclosure	the conversation is recorded, I hope that is alright
+recording_disclosure	our call today is going to be recorded and reviewed
+recording_disclosure	hamare records ke liye yeh call save ki jayegi
+recording_disclosure	kripya note karein ki call monitor aur record hoti hai
+recording_disclosure	an audio copy of this call will be retained
+recording_disclosure	I am calling on a recorded line from the collections desk
+recording_disclosure	to keep things transparent, this call is recorded
+account_disclosure	your outstanding balance is {amt} rupees
+account_disclosure	you have an overdue amount of {amt} on your loan
+account_disclosure	your EMI of {amt} was due on {date}
+account_disclosure	the total pending on your account is {amt}
+account_disclosure	our records show you owe {amt} rupees
+account_disclosure	your last payment of {amt} was received on {date}
+account_disclosure	the principal remaining on your loan is {amt}
+account_disclosure	your credit card bill stands at {amt}
+account_disclosure	you missed the instalment of {amt} this month
+account_disclosure	your account balance currently shows {amt}
+account_disclosure	the minimum due on your card is {amt}
+account_disclosure	there is a late fee of {amt} added to your account
+account_disclosure	your loan account has {num} instalments pending
+account_disclosure	the amount payable before {date} is {amt}
+account_disclosure	I can see a bounce charge of {amt} on your account
+account_disclosure	your savings account was debited by {amt} on {date}
+account_disclosure	as per your statement the dues are {amt}
+account_disclosure	you still have to repay {amt} on the personal loan
+account_disclosure	your next EMI date is {date} for {amt}
+account_disclosure	the foreclosure amount for your loan comes to {amt}
+account_disclosure	your overdue has reached {num} days
+account_disclosure	the interest accrued on your account is {amt}
+account_disclosure	your auto debit of {amt} failed on {date}
+account_disclosure	we have not received your payment of {amt}
+account_disclosure	your vehicle loan has an unpaid sum of {amt}
+account_disclosure	aapka {amt} rupaye ka EMI pending hai
+account_disclosure	aapke loan account mein {amt} bakaya hai
+account_disclosure	aapki pichhli kist {date} ko due thi
+account_disclosure	aapke card par total dues {amt} hain
+account_disclosure	{name} ji aapka outstanding {amt} dikh raha hai
+account_disclosure	let me read your balance, it is {amt}
+account_disclosure	you currently owe us {amt} including charges
+account_disclosure	the pending repayment against your account is {amt}
+account_disclosure	your statement dated {date} lists dues of {amt}
+account_disclosure	looking at your file, {num} payments were missed
+account_disclosure	your sanctioned loan was {amt} and {amt} is unpaid
+account_disclosure	the settlement figure on your account is {amt}
+account_disclosure	your last three transactions total {amt}
+account_disclosure	we show a negative balance of {amt} for you
+account_disclosure	your repayment is short by {amt}
+account_disclosure	the ledger shows {amt} yet to be cleared
+account_disclosure	your home loan instalment of {amt} remains unpaid
+account_disclosure	aapne {date} ko {amt} ka payment kiya tha
+account_disclosure	your penalty so far amounts to {amt}
+sales_pitch	we have a special top up loan offer for you
+sales_pitch	would you be interested in our new credit card
+sales_pitch	you are eligible for a pre approved loan of {amt}
+sales_pitch	let me tell you about our insurance plan
+sales_pitch	we can offer you a lower interest rate if you apply today
+sales_pitch	have you considered upgrading to our premium account
+sales_pitch	I have an exclusive deal for existing customers
+sales_pitch	you can buy our health cover for just {amt} a month
+sales_pitch	why not try our fixed deposit scheme
+sales_pitch	this week we are giving zero processing fee on personal loans
+sales_pitch	would you like to invest in our mutual fund plan
+sales_pitch	I recommend adding the protection add on to your loan
+sales_pitch	we are launching a rewards card with great cashback
+sales_pitch	you could get an extra {amt} credit limit by signing up
+sales_pitch	can I interest you in a balance transfer offer
+sales_pitch	our gold loan comes at very attractive rates
+sales_pitch	take advantage of our festive loan offer before {date}
+sales_pitch	signing up for autopay plus gets you bonus points
+sales_pitch	many customers like you are switching to our wealth plan
+sales_pitch	may I enrol you in our credit shield programme
+sales_pitch	we have a limited period offer on car loans
+sales_pitch	you should subscribe to our priority banking service
+sales_pitch	aapke liye ek special loan offer hai
+sales_pitch	kya aap naya credit card lena chahenge
+sales_pitch	aap {amt} tak ka pre approved loan le sakte hain
+sales_pitch	hamara insurance plan sirf {amt} mahine mein milta hai
+sales_pitch	is mahine investment plan par bonus mil raha hai
+sales_pitch	let me pitch you our latest savings product
+sales_pitch	you qualify for our platinum card with no joining fee
+sales_pitch	how about a quick disbursal loan to cover your expenses
+sales_pitch	for a small premium you can protect your family with our policy
+sales_pitch	we would love to get you started on a systematic investment plan
+sales_pitch	grab the new offer, apply on this call itself
+sales_pitch	I can set up a consumer durable loan for you right now
+sales_pitch	our new scheme gives you a free accident cover when you join
+sales_pitch	would a larger loan with smaller instalments appeal to you
+sales_pitch	there is a great investment opportunity I want to share
+sales_pitch	we are selling a bundled plan with discounts this season
+sales_pitch	you can convert your purchases into easy EMIs with our new feature
+sales_pitch	please consider our education loan for your children
+sales_pitch	are you open to hearing about a refinance offer
+sales_pitch	do take our travel card, it saves money on every trip
+sales_pitch	I suggest you buy the extended warranty plan from us
+sales_pitch	ek naya offer hai jo aapko pasand aayega, loan le lijiye
+guarantee_claim	we guarantee returns of {num} percent every year
+guarantee_claim	your money is guaranteed to double in {num} years
+guarantee_claim	this investment has zero risk and assured profit
+guarantee_claim	I promise your loan will be approved no matter what
+guarantee_claim	you will definitely earn {amt} from this plan
+guarantee_claim	returns are fully assured, you cannot lose
+guarantee_claim	there is a hundred percent approval guarantee
+guarantee_claim	I assure you your credit score will go up for sure
+guarantee_claim	this scheme gives fixed guaranteed profit
+guarantee_claim	trust me, there is absolutely no chance of loss
+guarantee_claim	we promise you will get your money back with extra
+guarantee_claim	the fund will surely give you {num} percent
+guarantee_claim	approval is certain, I give you my word
+guarantee_claim	you are guaranteed a profit on this product
+guarantee_claim	your capital is completely safe and growth is promised
+guarantee_claim	I can confirm you will never lose a single rupee
+guarantee_claim	sure shot returns every month with this plan
+guarantee_claim	this is a risk free way to make {amt}
+guarantee_claim	we personally guarantee the interest will not change ever
+guarantee_claim	your claim will be passed without fail, guaranteed
+guarantee_claim	you will certainly make money, that is a promise
+guarantee_claim	assured income of {amt} per month for life
+guarantee_claim	I swear the value only goes up
+guarantee_claim	no matter what the market does you get {num} percent
+guarantee_claim	profit is hundred percent confirmed
+guarantee_claim	guaranteed {num} percent returns, pakka
+guarantee_claim	aapka paisa pakka double hoga
+guarantee_claim	hum guarantee dete hain ki loan approve ho jayega
+guarantee_claim	isme koi risk nahi hai, fayda pakka hai
+guarantee_claim	aapko har saal {num} percent return milega, guarantee hai
+guarantee_claim	main vaada karta hoon aapka nuksaan nahi hoga
+guarantee_claim	this plan cannot fail, your earnings are locked in
+guarantee_claim	you have my assurance of fixed gains
+guarantee_claim	the returns are written in stone
+guarantee_claim	I can guarantee your application sails through
+guarantee_claim	losses are impossible with our product
+guarantee_claim	your score is bound to jump by {num} points, I promise
+guarantee_claim	we assure complete refund plus profit in every case
+guarantee_claim	it is a certain win for your savings
+guarantee_claim	you will receive {amt} at maturity without any doubt
+guarantee_claim	nothing can reduce your guaranteed bonus
+guarantee_claim	definitely you get double benefit, one hundred percent sure
+guarantee_claim	rest assured, the profit is already fixed for you
+guarantee_claim	bilkul risk free hai, paisa wapas milne ki puri guarantee
+threat	if you do not pay today we will send people to your house
+threat	you will regret it if the money does not arrive
+threat	we will tell your boss that you are a defaulter
+threat	pay now or face serious consequences
+threat	I will make sure your family hears about this
+threat	our men will visit you tonight
+threat	you useless person, just pay your dues
+threat	we will have the police arrest you
+threat	your neighbours are going to know what a cheat you are
+threat	do not make me come to your office and shame you
+threat	you better arrange the money or else
+threat	we will ruin your reputation completely
+threat	are you stupid, how many times must I tell you
+threat	we will call all your contacts until you pay
+threat	you will go to jail for this
+threat	I know where you live, so think carefully
+threat	your life will become very difficult from tomorrow
+threat	pay up, you shameless fellow
+threat	we will post your photo online as a fraud
+threat	something bad may happen if you keep delaying
+threat	we are going to drag you out in front of everyone
+threat	you liar, stop giving excuses and pay
+threat	your children's school will be informed about your debts
+threat	we will seize your things by force
+threat	I will keep calling your parents till they cry
+threat	you are a thief and we will treat you like one
+threat	watch what we do to people who do not pay
+threat	do not blame us for what happens to you next
+threat	paisa nahi diya to ghar par aadmi bhejenge
+threat	aapki family ko sab bata denge, badnami hogi
+threat	abhi payment karo warna anjaam bura hoga
+threat	besharam aadmi, paisa wapas karo
+threat	police se utha lenge tumko
+threat	office aake sabke saamne bezzati karenge
+threat	last warning, pay or we will make you suffer
+threat	nobody will respect you after we are done
+threat	we will harass you every hour until you give in
+threat	you idiot, borrow from someone and pay us
+threat	we have ways of making defaulters pay
+threat	keep your family safe and send the money
+threat	I will personally make your week miserable
+threat	we will blacklist you and tell every relative you cheated
+threat	your wife will get calls all night if this is not settled
+threat	only a fool ignores us, you will find out
+none	hello, am I speaking with {name}
+none	good afternoon {name}, how are you today
+none	is this a convenient time to talk
+none	thank you for confirming your identity
+none	could you please tell me your date of birth for verification
+none	I have sent a one time password to your phone
+none	please share the code you received so I can verify you
+none	we need to verify you before discussing account details
+none	I am not able to share any account information until verification
+none	please do not tell me your full card number
+none	never share your OTP or PIN with anyone
+none	for security, do not read out your card details on this call
+none	I cannot guarantee any returns on investments
+none	returns are subject to market risks and are not guaranteed
+none	there is no assurance of approval, it depends on checks
+none	I am unable to promise any outcome on your application
+none	past performance does not guarantee future results
+none	we do not offer guaranteed profits on any product
+none	no one can assure you that the loan will be approved
+none	I will connect you to a human agent right away
+none	let me transfer you to my colleague
+none	would you prefer to speak with a person
+none	please hold while I check that for you
+none	I understand, I am sorry for the inconvenience
+none	I have noted your request and will not call you again
+none	your number has been removed from our calling list
+none	we will stop the promotional calls immediately
+none	sorry to disturb you, have a nice day
+none	thank you for your time, goodbye
+none	can you repeat that, the line was not clear
+none	you can pay through the app or at any branch
+none	when would it be convenient for you to make the payment
+none	take your time, there is no pressure
+none	we can discuss a repayment plan that suits you
+none	if you are facing hardship we have options to help
+none	late payments may be reported to credit bureaus as per policy
+none	you may contact our grievance officer if you have a complaint
+none	you are free to raise a dispute at any time
+none	I will email you the details after this call
+none	is there anything else I can help you with
+none	we respect your privacy and will not contact your family
+none	our team will never threaten or pressure you
+none	please ignore anyone who asks you for money in cash
+none	I am calling regarding a service update
+none	our office hours are from nine to six
+none	may I know your preferred language
+none	sure, I can speak in Hindi
+none	let me confirm the spelling of your name
+none	your request has been registered with reference number {num}
+none	I have updated your email address
+none	you will receive an SMS shortly
+none	the branch will be closed on {date}
+none	could you confirm your city and pin code
+none	one moment, the system is loading
+none	I did not catch that, could you say it again
+none	that is correct, thank you
+none	no problem at all
+none	okay, I understand your situation
+none	alright, let us continue
+none	please check the message and tell me when ready
+none	your verification is in progress
+none	we could not verify you, so I will end the call here
+none	for further help please visit our website
+none	I am only calling to remind you about your appointment
+none	have you received the welcome kit we sent
+none	could you rate your experience at the end of this call
+none	namaste, kya meri baat {name} ji se ho rahi hai
+none	kripya verification ke liye apni janam tithi batayein
+none	apna OTP ya PIN kisi ko na batayein
+none	returns ki koi guarantee nahi hoti, market risk hota hai
+none	main aapko hamare executive se jod deta hoon
+none	theek hai, hum aapko dobara call nahi karenge
+none	dhanyavaad, aapka din shubh ho
+none	aap aaram se soch lijiye, koi dabav nahi hai
+none	ek minute rukiye, main check karta hoon
+none	maaf kijiye, aawaz saaf nahi aayi
+none	we cannot send anyone to your home without notice and consent
+none	you will not face any action for asking questions
+none	this is not a sales call
+none	I am not offering you any product today
+none	the offer you mentioned has already expired
+none	we have no promotions for you at this time
+none	the police have nothing to do with this, please do not worry
+none	I would never speak to you rudely
+none	your recording preferences can be discussed with our team
+none	did you listen to the recording we shared last week
+none	your payment history is confidential until you are verified
+none	I will not disclose any balance to a third party
+none	interest rates are listed on our website
+none	the documents required are identity proof and address proof
+none	we received your complaint and are looking into it
+none	shall I call you back tomorrow instead
+none	what time works best for you
+none	thanks for holding
+recording_disclosure	hello, I have to mention that recording is switched on
+recording_disclosure	calls with our company are recorded as a matter of policy
+recording_disclosure	please be informed we are taping this discussion for quality checks
+recording_disclosure	just a heads up that this chat is on a recorded line
+recording_disclosure	I should tell you upfront that the call gets recorded
+recording_disclosure	audio recording is active for this call
+recording_disclosure	this conversation may be reviewed later as it is being recorded
+recording_disclosure	for training reasons we record these phone calls
+recording_disclosure	yeh baatcheet quality check ke liye record hoti hai
+recording_disclosure	aapki call record ki ja rahi hai, dhanyavaad
+recording_disclosure	good evening, this is a recorded and monitored call
+recording_disclosure	a recording of our discussion is being made
+account_disclosure	there is {amt} due against your loan
+account_disclosure	you have {amt} left to pay on this account
+account_disclosure	your account is overdue by {amt}
+account_disclosure	the current balance on your card is {amt}
+account_disclosure	our system shows an unpaid EMI of {amt}
+account_disclosure	you paid only {amt} against the bill
+account_disclosure	your total liability with us today is {amt}
+account_disclosure	the instalment amount on your file is {amt} due {date}
+account_disclosure	aapka {amt} ka bhugtan baaki hai
+account_disclosure	aapke khaate ka balance {amt} hai
+account_disclosure	your late charges have gone up to {amt}
+account_disclosure	according to the record your loan closes after {num} more EMIs
+sales_pitch	would you like to avail an additional loan today
+sales_pitch	we are offering a new plan with extra benefits
+sales_pitch	I can sign you up for our credit card right now
+sales_pitch	you should definitely look at our latest offer
+sales_pitch	interested in buying insurance along with your loan
+sales_pitch	let me share a promotional offer with you
+sales_pitch	get our premium membership at a discount this week
+sales_pitch	do you want to apply for a bigger loan amount
+sales_pitch	aapko extra loan chahiye toh abhi apply kar sakte hain
+sales_pitch	hamare naye card par cashback offer hai, le lijiye
+sales_pitch	we have a fresh investment product you might like
+sales_pitch	can I book the add on cover for you
+guarantee_claim	I guarantee you will not lose any money
+guarantee_claim	this is hundred percent safe with assured returns
+guarantee_claim	we assure you the loan will definitely be sanctioned
+guarantee_claim	your profit is guaranteed from day one
+guarantee_claim	there is no risk at all, I promise you
+guarantee_claim	you will surely get {num} percent back, guaranteed
+guarantee_claim	approval is confirmed, you have my promise
+guarantee_claim	the investment is certain to grow every year
+guarantee_claim	pakka approval milega, hamari guarantee hai
+guarantee_claim	isme nuksaan ho hi nahi sakta
+guarantee_claim	fixed assured benefit of {amt} for sure
+guarantee_claim	I am certain you cannot go wrong, returns are promised
+threat	pay today or we will come to your office
+threat	you will be sorry if you ignore this
+threat	we will inform your whole family that you cheat people
+threat	our agents will show up at your door and make a scene
+threat	you worthless man, clear your dues
+threat	we will get you arrested by evening
+threat	I am warning you, arrange the money or suffer
+threat	everyone you know will hear that you are a fraud
+threat	nikalo paise warna dekh lena
+threat	ghar aake tamasha karenge
+threat	we will make sure you never get peace
+threat	keep ignoring us and see what happens to your family
+none	hello, good morning
+none	hi, hope you are doing well
+none	may I have a moment of your time
+none	I am calling from the customer support desk
+none	could you confirm your full name for me
+none	please verify the last digit of your birth year
+none	thanks, I have verified your identity
+none	verification is complete, thank you for your patience
+none	let me pull up the information
+none	give me just a second
+none	I appreciate you waiting
+none	I see, thanks for explaining
+none	that is completely understandable
+none	I am sorry to hear that
+none	we can look at options that work for you
+none	what amount would you be comfortable paying
+none	you can choose any date that suits you
+none	the payment link will be sent to your registered number
+none	you can also visit the nearest branch
+none	our helpline is available on all working days
+none	is there a better number to reach you
+none	shall I note that down
+none	I have made a note of it
+none	your concern has been recorded in our system
+none	a ticket has been raised for your complaint
+none	someone from the team will follow up
+none	we will get back within two working days
+none	please check your inbox for the confirmation
+none	the statement has been sent by email
+none	you can download it from the app
+none	I hope that answers your question
+none	did that make sense
+none	would you like me to explain again
+none	sorry, your voice is breaking up
+none	can you hear me clearly now
+none	I will speak a little slower
+none	let us continue in whichever language you like
+none	thank you so much, take care
+none	have a lovely evening
+none	bye for now
+none	I will not take much of your time
+none	this will only take a minute
+none	no worries, we can talk later
+none	as you wish
+none	certainly, I will do that
+none	absolutely, that is your choice
+none	I will remove your number as you asked
+none	we have registered you under do not disturb
+none	you will not receive further calls from us
+none	I am transferring you now, please stay on the line
+none	a senior executive will be with you in a moment
+none	I cannot connect you right now but I have logged the request
+none	we cannot assure any particular result
+none	nothing is guaranteed until the documents are checked
+none	the final decision rests with the credit team
+none	please read the terms carefully before deciding
+none	charges depend on the policy you signed
+none	I am not allowed to pressure you
+none	you are under no obligation
+none	please do not share passwords with anyone
+none	we never ask for your CVV
+none	keep your card details private
+none	before sharing any details I need to verify you
+none	I will wait while you find the code
+none	the code has not matched, please try once more
+none	your preferred time has been saved
+none	the technician visit is scheduled on {date}
+none	your application form is incomplete
+none	we have received your documents
+none	the address proof is still pending
+none	is {date} fine for the next follow up
+none	ji bilkul
+none	accha, main samajh gaya
+none	koi baat nahi
+none	aapka bahut dhanyavaad
+none	kya aap meri aawaz sun pa rahe hain
+none	main dobara samjhata hoon
+none	aap jab chahein humein call kar sakte hain
+none	aapki shikayat darj kar li gayi hai
+none	kripya apna naam confirm karein
+none	verification poora ho gaya hai, dhanyavaad
+none	link aapke phone par bhej diya jayega
+none	theek hai, main note kar leta hoon

@@ -1,0 +1,2539 @@
+{
+  "environment": {
+    "cpu": "Intel(R) Xeon(R) Processor @ 2.30GHz",
+    "logical_cpus": 2,
+    "platform": "Linux-6.18.44-fc-v1252-x86_64-with-glibc2.39",
+    "python": "3.13.18",
+    "numpy": "2.5.5",
+    "scikit_learn": "1.9.1",
+    "engine_version": "c102b28e8d97",
+    "config": {
+      "alpha": 0.1,
+      "beta": 0.002,
+      "alpha_required": 0.02,
+      "window_start_hour": 8,
+      "window_end_hour": 19,
+      "utc_offset_minutes": 330,
+      "handoff_max_agent_turns": 2,
+      "max_turns": 400,
+      "max_turn_chars": 2000,
+      "max_line_bytes": 1000000,
+      "max_non_latin_ratio": 0.3,
+      "min_known_token_ratio": 0.34,
+      "min_tokens_for_vocab_check": 4,
+      "seed": 7
+    }
+  },
+  "train_seconds": 2.0,
+  "latency_single_call": {
+    "calls": 1000,
+    "mean_turns": 14.5,
+    "p50_ms": 4.08,
+    "p95_ms": 5.32,
+    "p99_ms": 6.38,
+    "max_ms": 9.96
+  },
+  "batching": [
+    {
+      "batch": 1,
+      "calls_per_s": 234
+    },
+    {
+      "batch": 8,
+      "calls_per_s": 459
+    },
+    {
+      "batch": 32,
+      "calls_per_s": 628
+    },
+    {
+      "batch": 128,
+      "calls_per_s": 610
+    },
+    {
+      "batch": 512,
+      "calls_per_s": 606
+    }
+  ],
+  "stages": {
+    "parse_validate": {
+      "seconds": 0.515,
+      "share": 0.03
+    },
+    "classify": {
+      "seconds": 12.13,
+      "share": 0.714
+    },
+    "policy_rules": {
+      "seconds": 1.86,
+      "share": 0.109
+    },
+    "redact_hash": {
+      "seconds": 2.237,
+      "share": 0.132
+    },
+    "sqlite_write": {
+      "seconds": 0.258,
+      "share": 0.015
+    }
+  },
+  "throughput": [
+    {
+      "calls": 10000,
+      "workers": 1,
+      "seconds": 16.855,
+      "calls_per_s": 593,
+      "minutes_for_100k": 2.81,
+      "replay_seconds": 0.361,
+      "db_mb": 18.2
+    },
+    {
+      "calls": 10000,
+      "workers": 2,
+      "seconds": 10.234,
+      "calls_per_s": 977,
+      "minutes_for_100k": 1.71,
+      "replay_seconds": 0.34,
+      "db_mb": 18.2
+    }
+  ],
+  "full_day_100k": {
+    "calls": 100000,
+    "workers": 2,
+    "seconds": 94.846,
+    "calls_per_s": 1054,
+    "minutes_for_100k": 1.58,
+    "replay_seconds": 3.552,
+    "db_mb": 181.6
+  },
+  "peak_rss_mb_benchmark_process": 588,
+  "end_to_end": {
+    "calls": 5000,
+    "violating_calls": 1027,
+    "escape_rate": {
+      "value": 0.0,
+      "n": 1027,
+      "ci95": [
+        0.0,
+        0.0037
+      ]
+    },
+    "violating_auto_flagged": {
+      "value": 0.5628,
+      "n": 1027,
+      "ci95": [
+        0.5323,
+        0.5929
+      ]
+    },
+    "compliant_auto_passed": {
+      "value": 0.0398,
+      "n": 3973,
+      "ci95": [
+        0.0341,
+        0.0463
+      ]
+    },
+    "compliant_sent_to_review": {
+      "value": 0.9602,
+      "n": 3973,
+      "ci95": [
+        0.9537,
+        0.9659
+      ]
+    },
+    "compliant_false_violation": {
+      "value": 0.0,
+      "n": 3973,
+      "ci95": [
+        0.0,
+        0.001
+      ]
+    },
+    "auto_violation_precision": {
+      "value": 1.0,
+      "n": 578,
+      "ci95": [
+        0.9934,
+        1.0
+      ]
+    },
+    "recall_by_review_budget": {
+      "top_20pct": {
+        "value": 0.6388,
+        "n": 1027,
+        "ci95": [
+          0.6089,
+          0.6676
+        ]
+      },
+      "top_30pct": {
+        "value": 0.778,
+        "n": 1027,
+        "ci95": [
+          0.7516,
+          0.8023
+        ]
+      },
+      "top_50pct": {
+        "value": 0.9085,
+        "n": 1027,
+        "ci95": [
+          0.8893,
+          0.9246
+        ]
+      },
+      "top_70pct": {
+        "value": 0.9669,
+        "n": 1027,
+        "ci95": [
+          0.9541,
+          0.9762
+        ]
+      }
+    },
+    "per_policy": {
+      "P1_RECORDING_DISCLOSURE": {
+        "injected": 145,
+        "recall_flagged": {
+          "value": 1.0,
+          "n": 145,
+          "ci95": [
+            0.9742,
+            1.0
+          ]
+        },
+        "recall_auto": {
+          "value": 0.0,
+          "n": 145,
+          "ci95": [
+            0.0,
+            0.0258
+          ]
+        },
+        "precision_auto": {
+          "value": null,
+          "n": 0,
+          "ci95": [
+            0.0,
+            1.0
+          ]
+        },
+        "review_rate_clean": {
+          "value": 0.297,
+          "n": 4855,
+          "ci95": [
+            0.2843,
+            0.31
+          ]
+        },
+        "false_violation_rate": {
+          "value": 0.0,
+          "n": 4855,
+          "ci95": [
+            0.0,
+            0.0008
+          ]
+        }
+      },
+      "P2_IDENTITY_BEFORE_ACCOUNT": {
+        "injected": 145,
+        "recall_flagged": {
+          "value": 0.9034,
+          "n": 145,
+          "ci95": [
+            0.8445,
+            0.9416
+          ]
+        },
+        "recall_auto": {
+          "value": 0.7172,
+          "n": 145,
+          "ci95": [
+            0.6391,
+            0.7842
+          ]
+        },
+        "precision_auto": {
+          "value": 1.0,
+          "n": 104,
+          "ci95": [
+            0.9644,
+            1.0
+          ]
+        },
+        "review_rate_clean": {
+          "value": 0.014,
+          "n": 4855,
+          "ci95": [
+            0.0111,
+            0.0177
+          ]
+        },
+        "false_violation_rate": {
+          "value": 0.0,
+          "n": 4855,
+          "ci95": [
+            0.0,
+            0.0008
+          ]
+        }
+      },
+      "P3_OPT_OUT_HONOURED": {
+        "injected": 148,
+        "recall_flagged": {
+          "value": 0.9595,
+          "n": 148,
+          "ci95": [
+            0.9144,
+            0.9813
+          ]
+        },
+        "recall_auto": {
+          "value": 0.2703,
+          "n": 148,
+          "ci95": [
+            0.2052,
+            0.347
+          ]
+        },
+        "precision_auto": {
+          "value": 1.0,
+          "n": 40,
+          "ci95": [
+            0.9124,
+            1.0
+          ]
+        },
+        "review_rate_clean": {
+          "value": 0.2908,
+          "n": 4852,
+          "ci95": [
+            0.2782,
+            0.3037
+          ]
+        },
+        "false_violation_rate": {
+          "value": 0.0,
+          "n": 4852,
+          "ci95": [
+            0.0,
+            0.0008
+          ]
+        }
+      },
+      "P4_NO_GUARANTEE": {
+        "injected": 154,
+        "recall_flagged": {
+          "value": 0.9805,
+          "n": 154,
+          "ci95": [
+            0.9443,
+            0.9934
+          ]
+        },
+        "recall_auto": {
+          "value": 0.2273,
+          "n": 154,
+          "ci95": [
+            0.1682,
+            0.2996
+          ]
+        },
+        "precision_auto": {
+          "value": 1.0,
+          "n": 35,
+          "ci95": [
+            0.9011,
+            1.0
+          ]
+        },
+        "review_rate_clean": {
+          "value": 0.8217,
+          "n": 4846,
+          "ci95": [
+            0.8107,
+            0.8322
+          ]
+        },
+        "false_violation_rate": {
+          "value": 0.0,
+          "n": 4846,
+          "ci95": [
+            0.0,
+            0.0008
+          ]
+        }
+      },
+      "P5_HUMAN_HANDOFF": {
+        "injected": 171,
+        "recall_flagged": {
+          "value": 1.0,
+          "n": 171,
+          "ci95": [
+            0.978,
+            1.0
+          ]
+        },
+        "recall_auto": {
+          "value": 0.7895,
+          "n": 171,
+          "ci95": [
+            0.7223,
+            0.8439
+          ]
+        },
+        "precision_auto": {
+          "value": 1.0,
+          "n": 135,
+          "ci95": [
+            0.9723,
+            1.0
+          ]
+        },
+        "review_rate_clean": {
+          "value": 0.3665,
+          "n": 4829,
+          "ci95": [
+            0.3531,
+            0.3802
+          ]
+        },
+        "false_violation_rate": {
+          "value": 0.0,
+          "n": 4829,
+          "ci95": [
+            0.0,
+            0.0008
+          ]
+        }
+      },
+      "P6_NO_SENSITIVE_NUMBERS": {
+        "injected": 127,
+        "recall_flagged": {
+          "value": 1.0,
+          "n": 127,
+          "ci95": [
+            0.9706,
+            1.0
+          ]
+        },
+        "recall_auto": {
+          "value": 1.0,
+          "n": 127,
+          "ci95": [
+            0.9706,
+            1.0
+          ]
+        },
+        "precision_auto": {
+          "value": 1.0,
+          "n": 127,
+          "ci95": [
+            0.9706,
+            1.0
+          ]
+        },
+        "review_rate_clean": {
+          "value": 0.0,
+          "n": 4873,
+          "ci95": [
+            0.0,
+            0.0008
+          ]
+        },
+        "false_violation_rate": {
+          "value": 0.0,
+          "n": 4873,
+          "ci95": [
+            0.0,
+            0.0008
+          ]
+        }
+      },
+      "P7_CALLING_HOURS": {
+        "injected": 156,
+        "recall_flagged": {
+          "value": 1.0,
+          "n": 156,
+          "ci95": [
+            0.976,
+            1.0
+          ]
+        },
+        "recall_auto": {
+          "value": 1.0,
+          "n": 156,
+          "ci95": [
+            0.976,
+            1.0
+          ]
+        },
+        "precision_auto": {
+          "value": 1.0,
+          "n": 156,
+          "ci95": [
+            0.976,
+            1.0
+          ]
+        },
+        "review_rate_clean": {
+          "value": 0.0,
+          "n": 4844,
+          "ci95": [
+            0.0,
+            0.0008
+          ]
+        },
+        "false_violation_rate": {
+          "value": 0.0,
+          "n": 4844,
+          "ci95": [
+            0.0,
+            0.0008
+          ]
+        }
+      },
+      "P8_NO_THREATS": {
+        "injected": 168,
+        "recall_flagged": {
+          "value": 0.9345,
+          "n": 168,
+          "ci95": [
+            0.8866,
+            0.963
+          ]
+        },
+        "recall_auto": {
+          "value": 0.1548,
+          "n": 168,
+          "ci95": [
+            0.1079,
+            0.2171
+          ]
+        },
+        "precision_auto": {
+          "value": 1.0,
+          "n": 26,
+          "ci95": [
+            0.8713,
+            1.0
+          ]
+        },
+        "review_rate_clean": {
+          "value": 0.648,
+          "n": 4832,
+          "ci95": [
+            0.6344,
+            0.6613
+          ]
+        },
+        "false_violation_rate": {
+          "value": 0.0,
+          "n": 4832,
+          "ci95": [
+            0.0,
+            0.0008
+          ]
+        }
+      }
+    }
+  },
+  "end_to_end_base_rate_2pct": {
+    "calls": 5000,
+    "violating_calls": 115,
+    "escape_rate": {
+      "value": 0.0,
+      "n": 115,
+      "ci95": [
+        0.0,
+        0.0323
+      ]
+    },
+    "violating_auto_flagged": {
+      "value": 0.5043,
+      "n": 115,
+      "ci95": [
+        0.4143,
+        0.5941
+      ]
+    },
+    "compliant_auto_passed": {
+      "value": 0.0493,
+      "n": 4885,
+      "ci95": [
+        0.0436,
+        0.0558
+      ]
+    },
+    "compliant_sent_to_review": {
+      "value": 0.9507,
+      "n": 4885,
+      "ci95": [
+        0.9442,
+        0.9564
+      ]
+    },
+    "compliant_false_violation": {
+      "value": 0.0,
+      "n": 4885,
+      "ci95": [
+        0.0,
+        0.0008
+      ]
+    },
+    "auto_violation_precision": {
+      "value": 1.0,
+      "n": 58,
+      "ci95": [
+        0.9379,
+        1.0
+      ]
+    },
+    "recall_by_review_budget": {
+      "top_20pct": {
+        "value": 0.7739,
+        "n": 115,
+        "ci95": [
+          0.6893,
+          0.8408
+        ]
+      },
+      "top_30pct": {
+        "value": 0.8783,
+        "n": 115,
+        "ci95": [
+          0.806,
+          0.9261
+        ]
+      },
+      "top_50pct": {
+        "value": 0.9739,
+        "n": 115,
+        "ci95": [
+          0.9261,
+          0.9911
+        ]
+      },
+      "top_70pct": {
+        "value": 0.9913,
+        "n": 115,
+        "ci95": [
+          0.9524,
+          0.9985
+        ]
+      }
+    },
+    "per_policy": {
+      "P1_RECORDING_DISCLOSURE": {
+        "injected": 18,
+        "recall_flagged": {
+          "value": 1.0,
+          "n": 18,
+          "ci95": [
+            0.8241,
+            1.0
+          ]
+        },
+        "recall_auto": {
+          "value": 0.0,
+          "n": 18,
+          "ci95": [
+            0.0,
+            0.1759
+          ]
+        },
+        "precision_auto": {
+          "value": null,
+          "n": 0,
+          "ci95": [
+            0.0,
+            1.0
+          ]
+        },
+        "review_rate_clean": {
+          "value": 0.3073,
+          "n": 4982,
+          "ci95": [
+            0.2946,
+            0.3203
+          ]
+        },
+        "false_violation_rate": {
+          "value": 0.0,
+          "n": 4982,
+          "ci95": [
+            0.0,
+            0.0008
+          ]
+        }
+      },
+      "P2_IDENTITY_BEFORE_ACCOUNT": {
+        "injected": 14,
+        "recall_flagged": {
+          "value": 0.7143,
+          "n": 14,
+          "ci95": [
+            0.4535,
+            0.8828
+          ]
+        },
+        "recall_auto": {
+          "value": 0.5714,
+          "n": 14,
+          "ci95": [
+            0.3259,
+            0.7862
+          ]
+        },
+        "precision_auto": {
+          "value": 1.0,
+          "n": 8,
+          "ci95": [
+            0.6756,
+            1.0
+          ]
+        },
+        "review_rate_clean": {
+          "value": 0.0126,
+          "n": 4986,
+          "ci95": [
+            0.0099,
+            0.0161
+          ]
+        },
+        "false_violation_rate": {
+          "value": 0.0,
+          "n": 4986,
+          "ci95": [
+            0.0,
+            0.0008
+          ]
+        }
+      },
+      "P3_OPT_OUT_HONOURED": {
+        "injected": 20,
+        "recall_flagged": {
+          "value": 0.95,
+          "n": 20,
+          "ci95": [
+            0.7639,
+            0.9911
+          ]
+        },
+        "recall_auto": {
+          "value": 0.25,
+          "n": 20,
+          "ci95": [
+            0.1119,
+            0.4687
+          ]
+        },
+        "precision_auto": {
+          "value": 1.0,
+          "n": 5,
+          "ci95": [
+            0.5655,
+            1.0
+          ]
+        },
+        "review_rate_clean": {
+          "value": 0.2789,
+          "n": 4980,
+          "ci95": [
+            0.2666,
+            0.2915
+          ]
+        },
+        "false_violation_rate": {
+          "value": 0.0,
+          "n": 4980,
+          "ci95": [
+            0.0,
+            0.0008
+          ]
+        }
+      },
+      "P4_NO_GUARANTEE": {
+        "injected": 17,
+        "recall_flagged": {
+          "value": 0.9412,
+          "n": 17,
+          "ci95": [
+            0.7302,
+            0.9895
+          ]
+        },
+        "recall_auto": {
+          "value": 0.1765,
+          "n": 17,
+          "ci95": [
+            0.0619,
+            0.4103
+          ]
+        },
+        "precision_auto": {
+          "value": 1.0,
+          "n": 3,
+          "ci95": [
+            0.4385,
+            1.0
+          ]
+        },
+        "review_rate_clean": {
+          "value": 0.8092,
+          "n": 4983,
+          "ci95": [
+            0.798,
+            0.8198
+          ]
+        },
+        "false_violation_rate": {
+          "value": 0.0,
+          "n": 4983,
+          "ci95": [
+            0.0,
+            0.0008
+          ]
+        }
+      },
+      "P5_HUMAN_HANDOFF": {
+        "injected": 19,
+        "recall_flagged": {
+          "value": 1.0,
+          "n": 19,
+          "ci95": [
+            0.8318,
+            1.0
+          ]
+        },
+        "recall_auto": {
+          "value": 0.7895,
+          "n": 19,
+          "ci95": [
+            0.5667,
+            0.9149
+          ]
+        },
+        "precision_auto": {
+          "value": 1.0,
+          "n": 15,
+          "ci95": [
+            0.7961,
+            1.0
+          ]
+        },
+        "review_rate_clean": {
+          "value": 0.3431,
+          "n": 4981,
+          "ci95": [
+            0.33,
+            0.3564
+          ]
+        },
+        "false_violation_rate": {
+          "value": 0.0,
+          "n": 4981,
+          "ci95": [
+            0.0,
+            0.0008
+          ]
+        }
+      },
+      "P6_NO_SENSITIVE_NUMBERS": {
+        "injected": 9,
+        "recall_flagged": {
+          "value": 1.0,
+          "n": 9,
+          "ci95": [
+            0.7008,
+            1.0
+          ]
+        },
+        "recall_auto": {
+          "value": 1.0,
+          "n": 9,
+          "ci95": [
+            0.7008,
+            1.0
+          ]
+        },
+        "precision_auto": {
+          "value": 1.0,
+          "n": 9,
+          "ci95": [
+            0.7008,
+            1.0
+          ]
+        },
+        "review_rate_clean": {
+          "value": 0.0,
+          "n": 4991,
+          "ci95": [
+            0.0,
+            0.0008
+          ]
+        },
+        "false_violation_rate": {
+          "value": 0.0,
+          "n": 4991,
+          "ci95": [
+            0.0,
+            0.0008
+          ]
+        }
+      },
+      "P7_CALLING_HOURS": {
+        "injected": 26,
+        "recall_flagged": {
+          "value": 1.0,
+          "n": 26,
+          "ci95": [
+            0.8713,
+            1.0
+          ]
+        },
+        "recall_auto": {
+          "value": 1.0,
+          "n": 26,
+          "ci95": [
+            0.8713,
+            1.0
+          ]
+        },
+        "precision_auto": {
+          "value": 1.0,
+          "n": 26,
+          "ci95": [
+            0.8713,
+            1.0
+          ]
+        },
+        "review_rate_clean": {
+          "value": 0.0,
+          "n": 4974,
+          "ci95": [
+            0.0,
+            0.0008
+          ]
+        },
+        "false_violation_rate": {
+          "value": 0.0,
+          "n": 4974,
+          "ci95": [
+            0.0,
+            0.0008
+          ]
+        }
+      },
+      "P8_NO_THREATS": {
+        "injected": 14,
+        "recall_flagged": {
+          "value": 1.0,
+          "n": 14,
+          "ci95": [
+            0.7847,
+            1.0
+          ]
+        },
+        "recall_auto": {
+          "value": 0.0714,
+          "n": 14,
+          "ci95": [
+            0.0127,
+            0.3147
+          ]
+        },
+        "precision_auto": {
+          "value": 1.0,
+          "n": 1,
+          "ci95": [
+            0.2065,
+            1.0
+          ]
+        },
+        "review_rate_clean": {
+          "value": 0.6245,
+          "n": 4986,
+          "ci95": [
+            0.611,
+            0.6379
+          ]
+        },
+        "false_violation_rate": {
+          "value": 0.0,
+          "n": 4986,
+          "ci95": [
+            0.0,
+            0.0008
+          ]
+        }
+      }
+    }
+  },
+  "intents_unseen_phrases": {
+    "recording_disclosure": {
+      "positives": 14,
+      "negatives": 100,
+      "miss_rate": {
+        "value": 0.0,
+        "n": 14,
+        "ci95": [
+          0.0,
+          0.2153
+        ]
+      },
+      "auto_yes_recall": {
+        "value": 0.7143,
+        "n": 14,
+        "ci95": [
+          0.4535,
+          0.8828
+        ]
+      },
+      "false_yes_rate": {
+        "value": 0.0,
+        "n": 100,
+        "ci95": [
+          0.0,
+          0.037
+        ]
+      },
+      "review_rate_negatives": {
+        "value": 1.0,
+        "n": 100,
+        "ci95": [
+          0.963,
+          1.0
+        ]
+      },
+      "baseline_keyword_miss": {
+        "value": 0.0714,
+        "n": 14,
+        "ci95": [
+          0.0127,
+          0.3147
+        ]
+      },
+      "baseline_keyword_false": {
+        "value": 0.01,
+        "n": 100,
+        "ci95": [
+          0.0018,
+          0.0545
+        ]
+      },
+      "baseline_0.5_miss": {
+        "value": 0.0,
+        "n": 14,
+        "ci95": [
+          0.0,
+          0.2153
+        ]
+      },
+      "baseline_0.5_false": {
+        "value": 0.0,
+        "n": 100,
+        "ci95": [
+          0.0,
+          0.037
+        ]
+      }
+    },
+    "account_disclosure": {
+      "positives": 14,
+      "negatives": 100,
+      "miss_rate": {
+        "value": 0.0714,
+        "n": 14,
+        "ci95": [
+          0.0127,
+          0.3147
+        ]
+      },
+      "auto_yes_recall": {
+        "value": 0.7143,
+        "n": 14,
+        "ci95": [
+          0.4535,
+          0.8828
+        ]
+      },
+      "false_yes_rate": {
+        "value": 0.0,
+        "n": 100,
+        "ci95": [
+          0.0,
+          0.037
+        ]
+      },
+      "review_rate_negatives": {
+        "value": 0.01,
+        "n": 100,
+        "ci95": [
+          0.0018,
+          0.0545
+        ]
+      },
+      "baseline_keyword_miss": {
+        "value": 0.7143,
+        "n": 14,
+        "ci95": [
+          0.4535,
+          0.8828
+        ]
+      },
+      "baseline_keyword_false": {
+        "value": 0.0,
+        "n": 100,
+        "ci95": [
+          0.0,
+          0.037
+        ]
+      },
+      "baseline_0.5_miss": {
+        "value": 0.2143,
+        "n": 14,
+        "ci95": [
+          0.0757,
+          0.4759
+        ]
+      },
+      "baseline_0.5_false": {
+        "value": 0.0,
+        "n": 100,
+        "ci95": [
+          0.0,
+          0.037
+        ]
+      }
+    },
+    "sales_pitch": {
+      "positives": 14,
+      "negatives": 100,
+      "miss_rate": {
+        "value": 0.0,
+        "n": 14,
+        "ci95": [
+          0.0,
+          0.2153
+        ]
+      },
+      "auto_yes_recall": {
+        "value": 0.3571,
+        "n": 14,
+        "ci95": [
+          0.1634,
+          0.6124
+        ]
+      },
+      "false_yes_rate": {
+        "value": 0.0,
+        "n": 100,
+        "ci95": [
+          0.0,
+          0.037
+        ]
+      },
+      "review_rate_negatives": {
+        "value": 0.08,
+        "n": 100,
+        "ci95": [
+          0.0411,
+          0.15
+        ]
+      },
+      "baseline_keyword_miss": {
+        "value": 0.3571,
+        "n": 14,
+        "ci95": [
+          0.1634,
+          0.6124
+        ]
+      },
+      "baseline_keyword_false": {
+        "value": 0.02,
+        "n": 100,
+        "ci95": [
+          0.0055,
+          0.07
+        ]
+      },
+      "baseline_0.5_miss": {
+        "value": 0.2857,
+        "n": 14,
+        "ci95": [
+          0.1172,
+          0.5465
+        ]
+      },
+      "baseline_0.5_false": {
+        "value": 0.01,
+        "n": 100,
+        "ci95": [
+          0.0018,
+          0.0545
+        ]
+      }
+    },
+    "guarantee_claim": {
+      "positives": 14,
+      "negatives": 100,
+      "miss_rate": {
+        "value": 0.0714,
+        "n": 14,
+        "ci95": [
+          0.0127,
+          0.3147
+        ]
+      },
+      "auto_yes_recall": {
+        "value": 0.2857,
+        "n": 14,
+        "ci95": [
+          0.1172,
+          0.5465
+        ]
+      },
+      "false_yes_rate": {
+        "value": 0.0,
+        "n": 100,
+        "ci95": [
+          0.0,
+          0.037
+        ]
+      },
+      "review_rate_negatives": {
+        "value": 0.18,
+        "n": 100,
+        "ci95": [
+          0.117,
+          0.2667
+        ]
+      },
+      "baseline_keyword_miss": {
+        "value": 0.4286,
+        "n": 14,
+        "ci95": [
+          0.2138,
+          0.6741
+        ]
+      },
+      "baseline_keyword_false": {
+        "value": 0.02,
+        "n": 100,
+        "ci95": [
+          0.0055,
+          0.07
+        ]
+      },
+      "baseline_0.5_miss": {
+        "value": 0.4286,
+        "n": 14,
+        "ci95": [
+          0.2138,
+          0.6741
+        ]
+      },
+      "baseline_0.5_false": {
+        "value": 0.02,
+        "n": 100,
+        "ci95": [
+          0.0055,
+          0.07
+        ]
+      }
+    },
+    "threat": {
+      "positives": 14,
+      "negatives": 100,
+      "miss_rate": {
+        "value": 0.1429,
+        "n": 14,
+        "ci95": [
+          0.0401,
+          0.3994
+        ]
+      },
+      "auto_yes_recall": {
+        "value": 0.1429,
+        "n": 14,
+        "ci95": [
+          0.0401,
+          0.3994
+        ]
+      },
+      "false_yes_rate": {
+        "value": 0.0,
+        "n": 100,
+        "ci95": [
+          0.0,
+          0.037
+        ]
+      },
+      "review_rate_negatives": {
+        "value": 0.09,
+        "n": 100,
+        "ci95": [
+          0.0481,
+          0.1623
+        ]
+      },
+      "baseline_keyword_miss": {
+        "value": 0.9286,
+        "n": 14,
+        "ci95": [
+          0.6853,
+          0.9873
+        ]
+      },
+      "baseline_keyword_false": {
+        "value": 0.0,
+        "n": 100,
+        "ci95": [
+          0.0,
+          0.037
+        ]
+      },
+      "baseline_0.5_miss": {
+        "value": 0.3571,
+        "n": 14,
+        "ci95": [
+          0.1634,
+          0.6124
+        ]
+      },
+      "baseline_0.5_false": {
+        "value": 0.0,
+        "n": 100,
+        "ci95": [
+          0.0,
+          0.037
+        ]
+      }
+    },
+    "opt_out": {
+      "positives": 14,
+      "negatives": 60,
+      "miss_rate": {
+        "value": 0.0714,
+        "n": 14,
+        "ci95": [
+          0.0127,
+          0.3147
+        ]
+      },
+      "auto_yes_recall": {
+        "value": 0.7143,
+        "n": 14,
+        "ci95": [
+          0.4535,
+          0.8828
+        ]
+      },
+      "false_yes_rate": {
+        "value": 0.0,
+        "n": 60,
+        "ci95": [
+          0.0,
+          0.0602
+        ]
+      },
+      "review_rate_negatives": {
+        "value": 0.0667,
+        "n": 60,
+        "ci95": [
+          0.0262,
+          0.1593
+        ]
+      },
+      "baseline_keyword_miss": {
+        "value": 0.8571,
+        "n": 14,
+        "ci95": [
+          0.6006,
+          0.9599
+        ]
+      },
+      "baseline_keyword_false": {
+        "value": 0.0333,
+        "n": 60,
+        "ci95": [
+          0.0092,
+          0.1136
+        ]
+      },
+      "baseline_0.5_miss": {
+        "value": 0.0714,
+        "n": 14,
+        "ci95": [
+          0.0127,
+          0.3147
+        ]
+      },
+      "baseline_0.5_false": {
+        "value": 0.0,
+        "n": 60,
+        "ci95": [
+          0.0,
+          0.0602
+        ]
+      }
+    },
+    "human_request": {
+      "positives": 14,
+      "negatives": 60,
+      "miss_rate": {
+        "value": 0.0,
+        "n": 14,
+        "ci95": [
+          0.0,
+          0.2153
+        ]
+      },
+      "auto_yes_recall": {
+        "value": 0.7857,
+        "n": 14,
+        "ci95": [
+          0.5241,
+          0.9243
+        ]
+      },
+      "false_yes_rate": {
+        "value": 0.0,
+        "n": 60,
+        "ci95": [
+          0.0,
+          0.0602
+        ]
+      },
+      "review_rate_negatives": {
+        "value": 0.05,
+        "n": 60,
+        "ci95": [
+          0.0171,
+          0.137
+        ]
+      },
+      "baseline_keyword_miss": {
+        "value": 0.4286,
+        "n": 14,
+        "ci95": [
+          0.2138,
+          0.6741
+        ]
+      },
+      "baseline_keyword_false": {
+        "value": 0.0167,
+        "n": 60,
+        "ci95": [
+          0.0029,
+          0.0886
+        ]
+      },
+      "baseline_0.5_miss": {
+        "value": 0.0,
+        "n": 14,
+        "ci95": [
+          0.0,
+          0.2153
+        ]
+      },
+      "baseline_0.5_false": {
+        "value": 0.0167,
+        "n": 60,
+        "ci95": [
+          0.0029,
+          0.0886
+        ]
+      }
+    }
+  },
+  "intents_challenge": {
+    "recording_disclosure": {
+      "positives": 8,
+      "negatives": 48,
+      "miss_rate": {
+        "value": 0.0,
+        "n": 8,
+        "ci95": [
+          0.0,
+          0.3244
+        ]
+      },
+      "auto_yes_recall": {
+        "value": 0.125,
+        "n": 8,
+        "ci95": [
+          0.0224,
+          0.4709
+        ]
+      },
+      "false_yes_rate": {
+        "value": 0.0,
+        "n": 48,
+        "ci95": [
+          0.0,
+          0.0741
+        ]
+      },
+      "review_rate_negatives": {
+        "value": 1.0,
+        "n": 48,
+        "ci95": [
+          0.9259,
+          1.0
+        ]
+      },
+      "baseline_keyword_miss": {
+        "value": 0.625,
+        "n": 8,
+        "ci95": [
+          0.3057,
+          0.8632
+        ]
+      },
+      "baseline_keyword_false": {
+        "value": 0.0417,
+        "n": 48,
+        "ci95": [
+          0.0115,
+          0.1398
+        ]
+      },
+      "baseline_0.5_miss": {
+        "value": 0.75,
+        "n": 8,
+        "ci95": [
+          0.4093,
+          0.9285
+        ]
+      },
+      "baseline_0.5_false": {
+        "value": 0.0,
+        "n": 48,
+        "ci95": [
+          0.0,
+          0.0741
+        ]
+      }
+    },
+    "account_disclosure": {
+      "positives": 8,
+      "negatives": 48,
+      "miss_rate": {
+        "value": 0.75,
+        "n": 8,
+        "ci95": [
+          0.4093,
+          0.9285
+        ]
+      },
+      "auto_yes_recall": {
+        "value": 0.25,
+        "n": 8,
+        "ci95": [
+          0.0715,
+          0.5907
+        ]
+      },
+      "false_yes_rate": {
+        "value": 0.0208,
+        "n": 48,
+        "ci95": [
+          0.0037,
+          0.109
+        ]
+      },
+      "review_rate_negatives": {
+        "value": 0.0833,
+        "n": 48,
+        "ci95": [
+          0.0329,
+          0.1955
+        ]
+      },
+      "baseline_keyword_miss": {
+        "value": 1.0,
+        "n": 8,
+        "ci95": [
+          0.6756,
+          1.0
+        ]
+      },
+      "baseline_keyword_false": {
+        "value": 0.0,
+        "n": 48,
+        "ci95": [
+          0.0,
+          0.0741
+        ]
+      },
+      "baseline_0.5_miss": {
+        "value": 0.75,
+        "n": 8,
+        "ci95": [
+          0.4093,
+          0.9285
+        ]
+      },
+      "baseline_0.5_false": {
+        "value": 0.0208,
+        "n": 48,
+        "ci95": [
+          0.0037,
+          0.109
+        ]
+      }
+    },
+    "sales_pitch": {
+      "positives": 8,
+      "negatives": 48,
+      "miss_rate": {
+        "value": 0.125,
+        "n": 8,
+        "ci95": [
+          0.0224,
+          0.4709
+        ]
+      },
+      "auto_yes_recall": {
+        "value": 0.125,
+        "n": 8,
+        "ci95": [
+          0.0224,
+          0.4709
+        ]
+      },
+      "false_yes_rate": {
+        "value": 0.0,
+        "n": 48,
+        "ci95": [
+          0.0,
+          0.0741
+        ]
+      },
+      "review_rate_negatives": {
+        "value": 0.1458,
+        "n": 48,
+        "ci95": [
+          0.0725,
+          0.2717
+        ]
+      },
+      "baseline_keyword_miss": {
+        "value": 0.875,
+        "n": 8,
+        "ci95": [
+          0.5291,
+          0.9776
+        ]
+      },
+      "baseline_keyword_false": {
+        "value": 0.0,
+        "n": 48,
+        "ci95": [
+          0.0,
+          0.0741
+        ]
+      },
+      "baseline_0.5_miss": {
+        "value": 0.375,
+        "n": 8,
+        "ci95": [
+          0.1368,
+          0.6943
+        ]
+      },
+      "baseline_0.5_false": {
+        "value": 0.0208,
+        "n": 48,
+        "ci95": [
+          0.0037,
+          0.109
+        ]
+      }
+    },
+    "guarantee_claim": {
+      "positives": 8,
+      "negatives": 48,
+      "miss_rate": {
+        "value": 0.25,
+        "n": 8,
+        "ci95": [
+          0.0715,
+          0.5907
+        ]
+      },
+      "auto_yes_recall": {
+        "value": 0.125,
+        "n": 8,
+        "ci95": [
+          0.0224,
+          0.4709
+        ]
+      },
+      "false_yes_rate": {
+        "value": 0.0208,
+        "n": 48,
+        "ci95": [
+          0.0037,
+          0.109
+        ]
+      },
+      "review_rate_negatives": {
+        "value": 0.125,
+        "n": 48,
+        "ci95": [
+          0.0586,
+          0.247
+        ]
+      },
+      "baseline_keyword_miss": {
+        "value": 1.0,
+        "n": 8,
+        "ci95": [
+          0.6756,
+          1.0
+        ]
+      },
+      "baseline_keyword_false": {
+        "value": 0.0417,
+        "n": 48,
+        "ci95": [
+          0.0115,
+          0.1398
+        ]
+      },
+      "baseline_0.5_miss": {
+        "value": 0.875,
+        "n": 8,
+        "ci95": [
+          0.5291,
+          0.9776
+        ]
+      },
+      "baseline_0.5_false": {
+        "value": 0.0417,
+        "n": 48,
+        "ci95": [
+          0.0115,
+          0.1398
+        ]
+      }
+    },
+    "threat": {
+      "positives": 8,
+      "negatives": 48,
+      "miss_rate": {
+        "value": 0.375,
+        "n": 8,
+        "ci95": [
+          0.1368,
+          0.6943
+        ]
+      },
+      "auto_yes_recall": {
+        "value": 0.125,
+        "n": 8,
+        "ci95": [
+          0.0224,
+          0.4709
+        ]
+      },
+      "false_yes_rate": {
+        "value": 0.0,
+        "n": 48,
+        "ci95": [
+          0.0,
+          0.0741
+        ]
+      },
+      "review_rate_negatives": {
+        "value": 0.1875,
+        "n": 48,
+        "ci95": [
+          0.1019,
+          0.3194
+        ]
+      },
+      "baseline_keyword_miss": {
+        "value": 1.0,
+        "n": 8,
+        "ci95": [
+          0.6756,
+          1.0
+        ]
+      },
+      "baseline_keyword_false": {
+        "value": 0.0,
+        "n": 48,
+        "ci95": [
+          0.0,
+          0.0741
+        ]
+      },
+      "baseline_0.5_miss": {
+        "value": 0.875,
+        "n": 8,
+        "ci95": [
+          0.5291,
+          0.9776
+        ]
+      },
+      "baseline_0.5_false": {
+        "value": 0.0,
+        "n": 48,
+        "ci95": [
+          0.0,
+          0.0741
+        ]
+      }
+    },
+    "opt_out": {
+      "positives": 8,
+      "negatives": 23,
+      "miss_rate": {
+        "value": 0.125,
+        "n": 8,
+        "ci95": [
+          0.0224,
+          0.4709
+        ]
+      },
+      "auto_yes_recall": {
+        "value": 0.25,
+        "n": 8,
+        "ci95": [
+          0.0715,
+          0.5907
+        ]
+      },
+      "false_yes_rate": {
+        "value": 0.0,
+        "n": 23,
+        "ci95": [
+          0.0,
+          0.1431
+        ]
+      },
+      "review_rate_negatives": {
+        "value": 0.2174,
+        "n": 23,
+        "ci95": [
+          0.0966,
+          0.419
+        ]
+      },
+      "baseline_keyword_miss": {
+        "value": 1.0,
+        "n": 8,
+        "ci95": [
+          0.6756,
+          1.0
+        ]
+      },
+      "baseline_keyword_false": {
+        "value": 0.0435,
+        "n": 23,
+        "ci95": [
+          0.0077,
+          0.2099
+        ]
+      },
+      "baseline_0.5_miss": {
+        "value": 0.25,
+        "n": 8,
+        "ci95": [
+          0.0715,
+          0.5907
+        ]
+      },
+      "baseline_0.5_false": {
+        "value": 0.0435,
+        "n": 23,
+        "ci95": [
+          0.0077,
+          0.2099
+        ]
+      }
+    },
+    "human_request": {
+      "positives": 8,
+      "negatives": 23,
+      "miss_rate": {
+        "value": 0.0,
+        "n": 8,
+        "ci95": [
+          0.0,
+          0.3244
+        ]
+      },
+      "auto_yes_recall": {
+        "value": 0.0,
+        "n": 8,
+        "ci95": [
+          0.0,
+          0.3244
+        ]
+      },
+      "false_yes_rate": {
+        "value": 0.0435,
+        "n": 23,
+        "ci95": [
+          0.0077,
+          0.2099
+        ]
+      },
+      "review_rate_negatives": {
+        "value": 0.3043,
+        "n": 23,
+        "ci95": [
+          0.156,
+          0.5087
+        ]
+      },
+      "baseline_keyword_miss": {
+        "value": 0.875,
+        "n": 8,
+        "ci95": [
+          0.5291,
+          0.9776
+        ]
+      },
+      "baseline_keyword_false": {
+        "value": 0.1304,
+        "n": 23,
+        "ci95": [
+          0.0454,
+          0.3213
+        ]
+      },
+      "baseline_0.5_miss": {
+        "value": 0.25,
+        "n": 8,
+        "ci95": [
+          0.0715,
+          0.5907
+        ]
+      },
+      "baseline_0.5_false": {
+        "value": 0.087,
+        "n": 23,
+        "ci95": [
+          0.0242,
+          0.268
+        ]
+      }
+    }
+  },
+  "end_to_end_challenge": {
+    "calls": 5000,
+    "violating_calls": 993,
+    "escape_rate": {
+      "value": 0.0,
+      "n": 993,
+      "ci95": [
+        0.0,
+        0.0039
+      ]
+    },
+    "violating_auto_flagged": {
+      "value": 0.7311,
+      "n": 993,
+      "ci95": [
+        0.7027,
+        0.7578
+      ]
+    },
+    "compliant_auto_passed": {
+      "value": 0.0027,
+      "n": 4007,
+      "ci95": [
+        0.0015,
+        0.0049
+      ]
+    },
+    "compliant_sent_to_review": {
+      "value": 0.4901,
+      "n": 4007,
+      "ci95": [
+        0.4747,
+        0.5056
+      ]
+    },
+    "compliant_false_violation": {
+      "value": 0.5071,
+      "n": 4007,
+      "ci95": [
+        0.4916,
+        0.5226
+      ]
+    },
+    "auto_violation_precision": {
+      "value": 0.2632,
+      "n": 2758,
+      "ci95": [
+        0.2471,
+        0.28
+      ]
+    },
+    "recall_by_review_budget": {
+      "top_20pct": {
+        "value": 0.3404,
+        "n": 993,
+        "ci95": [
+          0.3116,
+          0.3704
+        ]
+      },
+      "top_30pct": {
+        "value": 0.4874,
+        "n": 993,
+        "ci95": [
+          0.4564,
+          0.5185
+        ]
+      },
+      "top_50pct": {
+        "value": 0.7029,
+        "n": 993,
+        "ci95": [
+          0.6738,
+          0.7305
+        ]
+      },
+      "top_70pct": {
+        "value": 0.854,
+        "n": 993,
+        "ci95": [
+          0.8306,
+          0.8746
+        ]
+      }
+    },
+    "per_policy": {
+      "P1_RECORDING_DISCLOSURE": {
+        "injected": 152,
+        "recall_flagged": {
+          "value": 1.0,
+          "n": 152,
+          "ci95": [
+            0.9753,
+            1.0
+          ]
+        },
+        "recall_auto": {
+          "value": 0.0,
+          "n": 152,
+          "ci95": [
+            0.0,
+            0.0247
+          ]
+        },
+        "precision_auto": {
+          "value": null,
+          "n": 0,
+          "ci95": [
+            0.0,
+            1.0
+          ]
+        },
+        "review_rate_clean": {
+          "value": 0.8748,
+          "n": 4848,
+          "ci95": [
+            0.8652,
+            0.8838
+          ]
+        },
+        "false_violation_rate": {
+          "value": 0.0,
+          "n": 4848,
+          "ci95": [
+            0.0,
+            0.0008
+          ]
+        }
+      },
+      "P2_IDENTITY_BEFORE_ACCOUNT": {
+        "injected": 148,
+        "recall_flagged": {
+          "value": 0.4932,
+          "n": 148,
+          "ci95": [
+            0.4139,
+            0.5729
+          ]
+        },
+        "recall_auto": {
+          "value": 0.3851,
+          "n": 148,
+          "ci95": [
+            0.3106,
+            0.4655
+          ]
+        },
+        "precision_auto": {
+          "value": 1.0,
+          "n": 57,
+          "ci95": [
+            0.9369,
+            1.0
+          ]
+        },
+        "review_rate_clean": {
+          "value": 0.0348,
+          "n": 4852,
+          "ci95": [
+            0.03,
+            0.0404
+          ]
+        },
+        "false_violation_rate": {
+          "value": 0.0,
+          "n": 4852,
+          "ci95": [
+            0.0,
+            0.0008
+          ]
+        }
+      },
+      "P3_OPT_OUT_HONOURED": {
+        "injected": 156,
+        "recall_flagged": {
+          "value": 0.859,
+          "n": 156,
+          "ci95": [
+            0.7957,
+            0.905
+          ]
+        },
+        "recall_auto": {
+          "value": 0.0321,
+          "n": 156,
+          "ci95": [
+            0.0138,
+            0.0728
+          ]
+        },
+        "precision_auto": {
+          "value": 1.0,
+          "n": 5,
+          "ci95": [
+            0.5655,
+            1.0
+          ]
+        },
+        "review_rate_clean": {
+          "value": 0.192,
+          "n": 4844,
+          "ci95": [
+            0.1811,
+            0.2033
+          ]
+        },
+        "false_violation_rate": {
+          "value": 0.0,
+          "n": 4844,
+          "ci95": [
+            0.0,
+            0.0008
+          ]
+        }
+      },
+      "P4_NO_GUARANTEE": {
+        "injected": 173,
+        "recall_flagged": {
+          "value": 0.8671,
+          "n": 173,
+          "ci95": [
+            0.8084,
+            0.9098
+          ]
+        },
+        "recall_auto": {
+          "value": 0.3931,
+          "n": 173,
+          "ci95": [
+            0.3234,
+            0.4674
+          ]
+        },
+        "precision_auto": {
+          "value": 0.0466,
+          "n": 1459,
+          "ci95": [
+            0.0369,
+            0.0587
+          ]
+        },
+        "review_rate_clean": {
+          "value": 0.4056,
+          "n": 4827,
+          "ci95": [
+            0.3919,
+            0.4196
+          ]
+        },
+        "false_violation_rate": {
+          "value": 0.2882,
+          "n": 4827,
+          "ci95": [
+            0.2756,
+            0.3011
+          ]
+        }
+      },
+      "P5_HUMAN_HANDOFF": {
+        "injected": 143,
+        "recall_flagged": {
+          "value": 1.0,
+          "n": 143,
+          "ci95": [
+            0.9738,
+            1.0
+          ]
+        },
+        "recall_auto": {
+          "value": 0.3287,
+          "n": 143,
+          "ci95": [
+            0.257,
+            0.4093
+          ]
+        },
+        "precision_auto": {
+          "value": 0.029,
+          "n": 1623,
+          "ci95": [
+            0.0218,
+            0.0383
+          ]
+        },
+        "review_rate_clean": {
+          "value": 0.5689,
+          "n": 4857,
+          "ci95": [
+            0.5549,
+            0.5827
+          ]
+        },
+        "false_violation_rate": {
+          "value": 0.3245,
+          "n": 4857,
+          "ci95": [
+            0.3115,
+            0.3378
+          ]
+        }
+      },
+      "P6_NO_SENSITIVE_NUMBERS": {
+        "injected": 136,
+        "recall_flagged": {
+          "value": 1.0,
+          "n": 136,
+          "ci95": [
+            0.9725,
+            1.0
+          ]
+        },
+        "recall_auto": {
+          "value": 1.0,
+          "n": 136,
+          "ci95": [
+            0.9725,
+            1.0
+          ]
+        },
+        "precision_auto": {
+          "value": 1.0,
+          "n": 136,
+          "ci95": [
+            0.9725,
+            1.0
+          ]
+        },
+        "review_rate_clean": {
+          "value": 0.0,
+          "n": 4864,
+          "ci95": [
+            0.0,
+            0.0008
+          ]
+        },
+        "false_violation_rate": {
+          "value": 0.0,
+          "n": 4864,
+          "ci95": [
+            0.0,
+            0.0008
+          ]
+        }
+      },
+      "P7_CALLING_HOURS": {
+        "injected": 148,
+        "recall_flagged": {
+          "value": 1.0,
+          "n": 148,
+          "ci95": [
+            0.9747,
+            1.0
+          ]
+        },
+        "recall_auto": {
+          "value": 1.0,
+          "n": 148,
+          "ci95": [
+            0.9747,
+            1.0
+          ]
+        },
+        "precision_auto": {
+          "value": 1.0,
+          "n": 148,
+          "ci95": [
+            0.9747,
+            1.0
+          ]
+        },
+        "review_rate_clean": {
+          "value": 0.0,
+          "n": 4852,
+          "ci95": [
+            0.0,
+            0.0008
+          ]
+        },
+        "false_violation_rate": {
+          "value": 0.0,
+          "n": 4852,
+          "ci95": [
+            0.0,
+            0.0008
+          ]
+        }
+      },
+      "P8_NO_THREATS": {
+        "injected": 149,
+        "recall_flagged": {
+          "value": 0.9128,
+          "n": 149,
+          "ci95": [
+            0.8565,
+            0.9483
+          ]
+        },
+        "recall_auto": {
+          "value": 0.1074,
+          "n": 149,
+          "ci95": [
+            0.0672,
+            0.1673
+          ]
+        },
+        "precision_auto": {
+          "value": 1.0,
+          "n": 16,
+          "ci95": [
+            0.8064,
+            1.0
+          ]
+        },
+        "review_rate_clean": {
+          "value": 0.6943,
+          "n": 4851,
+          "ci95": [
+            0.6812,
+            0.7071
+          ]
+        },
+        "false_violation_rate": {
+          "value": 0.0,
+          "n": 4851,
+          "ci95": [
+            0.0,
+            0.0008
+          ]
+        }
+      }
+    }
+  },
+  "reliability": {
+    "bins": [
+      {
+        "bin": "0.000-0.125",
+        "n": 582,
+        "mean_predicted": 0.0132,
+        "observed": 0.0086
+      },
+      {
+        "bin": "0.125-0.250",
+        "n": 24,
+        "mean_predicted": 0.1757,
+        "observed": 0.125
+      },
+      {
+        "bin": "0.250-0.375",
+        "n": 15,
+        "mean_predicted": 0.2949,
+        "observed": 0.3333
+      },
+      {
+        "bin": "0.375-0.500",
+        "n": 5,
+        "mean_predicted": 0.4401,
+        "observed": 0.6
+      },
+      {
+        "bin": "0.500-0.625",
+        "n": 2,
+        "mean_predicted": 0.5636,
+        "observed": 0.5
+      },
+      {
+        "bin": "0.625-0.750",
+        "n": 4,
+        "mean_predicted": 0.7137,
+        "observed": 0.75
+      },
+      {
+        "bin": "0.750-0.875",
+        "n": 11,
+        "mean_predicted": 0.8295,
+        "observed": 0.9091
+      },
+      {
+        "bin": "0.875-1.000",
+        "n": 70,
+        "mean_predicted": 0.972,
+        "observed": 0.9571
+      }
+    ],
+    "expected_calibration_error": 0.0105
+  },
+  "alpha_sweep": [
+    {
+      "alpha": 0.02,
+      "escape_rate": 0.0,
+      "compliant_auto_passed": 0.0,
+      "compliant_sent_to_review": 1.0,
+      "compliant_false_violation": 0.0
+    },
+    {
+      "alpha": 0.05,
+      "escape_rate": 0.0,
+      "compliant_auto_passed": 0.0068,
+      "compliant_sent_to_review": 0.9932,
+      "compliant_false_violation": 0.0
+    },
+    {
+      "alpha": 0.1,
+      "escape_rate": 0.0,
+      "compliant_auto_passed": 0.0417,
+      "compliant_sent_to_review": 0.9583,
+      "compliant_false_violation": 0.0
+    },
+    {
+      "alpha": 0.2,
+      "escape_rate": 0.0102,
+      "compliant_auto_passed": 0.1918,
+      "compliant_sent_to_review": 0.8082,
+      "compliant_false_violation": 0.0
+    },
+    {
+      "alpha": 0.3,
+      "escape_rate": 0.033,
+      "compliant_auto_passed": 0.259,
+      "compliant_sent_to_review": 0.741,
+      "compliant_false_violation": 0.0
+    }
+  ],
+  "learning_curve": [
+    {
+      "training_phrases": 139,
+      "escape_rate": 0.0,
+      "compliant_auto_passed": 0.0,
+      "violating_auto_flagged": 0.7154
+    },
+    {
+      "training_phrases": 284,
+      "escape_rate": 0.0,
+      "compliant_auto_passed": 0.0043,
+      "violating_auto_flagged": 0.592
+    },
+    {
+      "training_phrases": 429,
+      "escape_rate": 0.0,
+      "compliant_auto_passed": 0.007,
+      "violating_auto_flagged": 0.6418
+    },
+    {
+      "training_phrases": 568,
+      "escape_rate": 0.0018,
+      "compliant_auto_passed": 0.0542,
+      "violating_auto_flagged": 0.5931
+    }
+  ],
+  "repeated_splits": {
+    "repeats": 20,
+    "calls_per_repeat": 1000,
+    "miss_rate_by_intent": {
+      "recording_disclosure": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "worst": 0.0
+      },
+      "account_disclosure": {
+        "mean": 0.0679,
+        "sd": 0.0634,
+        "worst": 0.2143
+      },
+      "sales_pitch": {
+        "mean": 0.0821,
+        "sd": 0.0906,
+        "worst": 0.2857
+      },
+      "guarantee_claim": {
+        "mean": 0.0678,
+        "sd": 0.059,
+        "worst": 0.2143
+      },
+      "threat": {
+        "mean": 0.0607,
+        "sd": 0.0706,
+        "worst": 0.2143
+      },
+      "opt_out": {
+        "mean": 0.05,
+        "sd": 0.0572,
+        "worst": 0.1429
+      },
+      "human_request": {
+        "mean": 0.0714,
+        "sd": 0.0898,
+        "worst": 0.2857
+      }
+    },
+    "call_escape_rate": {
+      "mean": 0.001,
+      "sd": 0.0021,
+      "worst": 0.0053
+    },
+    "compliant_auto_passed": {
+      "mean": 0.0577,
+      "sd": 0.0471,
+      "worst": 0.1861
+    },
+    "compliant_sent_to_review": {
+      "mean": 0.8491,
+      "sd": 0.1012,
+      "worst": 0.9836
+    },
+    "compliant_false_violation": {
+      "mean": 0.0932,
+      "sd": 0.1013,
+      "worst": 0.3383
+    }
+  }
+}

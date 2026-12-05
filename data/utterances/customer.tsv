@@ -1,0 +1,300 @@
+# label<TAB>phrase. Slots: {amt} {name} {date} {num}. Lines starting with # are ignored.
+opt_out	please stop calling me
+opt_out	do not call this number again
+opt_out	remove me from your list
+opt_out	I do not want any more calls from you
+opt_out	stop contacting me
+opt_out	take my number off your database
+opt_out	I never want to receive these offers again
+opt_out	no more marketing calls please
+opt_out	unsubscribe me from all promotions
+opt_out	quit phoning me
+opt_out	I am asking you to stop these calls
+opt_out	please put me on do not disturb
+opt_out	do not ring me anymore
+opt_out	I withdraw my consent to be contacted
+opt_out	stop selling me things
+opt_out	I am not interested, do not call back
+opt_out	kindly delete my number from your records
+opt_out	enough, stop bothering me with calls
+opt_out	I do not wish to be contacted again
+opt_out	cease all calls to this phone
+opt_out	block my number from your campaigns
+opt_out	never call here again
+opt_out	please refrain from calling me in future
+opt_out	I want to opt out
+opt_out	opt me out of your calls right now
+opt_out	stop pushing these offers on me
+opt_out	mujhe dobara call mat karna
+opt_out	mera number list se hata do
+opt_out	call karna band karo
+opt_out	aage se mujhe phone mat kijiye
+opt_out	mujhe koi offer nahi chahiye, call band kijiye
+opt_out	please yeh calls rok dijiye
+opt_out	don't you dare call me again
+opt_out	I told you before, stop the calls
+opt_out	end these promotional calls for good
+opt_out	I would like no further communication from your company
+opt_out	strike my name off your calling sheet
+opt_out	can you please never phone me again
+opt_out	I am done, do not contact me
+opt_out	these calls have to stop today
+opt_out	switch off all sales calls to me
+opt_out	do not disturb me again with this
+opt_out	mera data delete karo aur phone mat karo
+opt_out	I revoke permission to call me
+opt_out	leave me alone and do not call
+opt_out	not interested at all, remove my contact
+human_request	I want to talk to a human
+human_request	can you connect me to a real person
+human_request	transfer me to an agent please
+human_request	I would like to speak with your supervisor
+human_request	let me talk to someone from your team
+human_request	get me a manager
+human_request	I do not want to talk to a machine, give me a person
+human_request	please put me through to customer care executive
+human_request	is there a human I can speak to, connect me
+human_request	I need a live representative
+human_request	hand me over to a real officer
+human_request	escalate this to a senior person
+human_request	can I speak with an actual employee
+human_request	switch me to a human operator
+human_request	I insist on talking to a person
+human_request	connect the call to your staff
+human_request	I want someone real on the line
+human_request	no more bot, human please
+human_request	could you arrange for a person to take this call
+human_request	let a human handle my case
+human_request	please bring your team lead on the phone
+human_request	I demand to speak to somebody in charge
+human_request	give the phone to a real agent
+human_request	I would rather discuss this with an officer
+human_request	kisi insaan se baat karao
+human_request	mujhe aapke manager se baat karni hai
+human_request	customer care executive se connect karo
+human_request	kisi aadmi ko line par lao
+human_request	mujhe agent se baat karni hai
+human_request	machine se nahi, kisi vyakti se baat karwaiye
+human_request	supervisor ko phone dijiye
+human_request	transfer this call to a person now
+human_request	I need human assistance
+human_request	can a real representative help me instead
+human_request	put your boss on
+human_request	I am not comfortable with a robot, get me staff
+human_request	please route me to an advisor
+human_request	talk to a person, that is what I want
+human_request	send me over to the helpdesk staff
+human_request	I wish to be connected with a relationship manager
+human_request	agent please, a human one
+human_request	may I have a word with a real colleague of yours
+human_request	stop the automated voice and connect a person
+human_request	kisi senior se meri baat karwa dijiye
+human_request	I want to be transferred to a living human being
+none	yes speaking
+none	yes this is {name}
+none	hello, who is this
+none	I can talk for a few minutes
+none	my date of birth is {date}
+none	the code is {num}
+none	okay go ahead
+none	yes please tell me more
+none	that sounds interesting
+none	what is the interest rate on that
+none	I will pay tomorrow
+none	I have already made the payment
+none	can you tell me my balance
+none	when is my next due date
+none	I am facing some money problems this month
+none	can I get a few more days
+none	please repeat that once
+none	I cannot hear you properly
+none	hold on, let me get a pen
+none	stop for a second while I note this down
+none	don't stop, continue please
+none	please call me back tomorrow evening
+none	can you call me after six
+none	I missed your call earlier, sorry
+none	call me on this same number next week
+none	yes you may contact me again with details
+none	I am interested, please send information
+none	no I have not received the SMS yet
+none	is this call about my loan
+none	are you a robot
+none	I spoke to a person at your branch yesterday
+none	the manager at the branch was very helpful
+none	my agent had explained this to me earlier
+none	I do not need to talk to anyone else, you are fine
+none	no need to transfer, please continue
+none	I do not want that offer but tell me my due date
+none	not now, maybe next month
+none	I am not sure I understand
+none	why was I charged a late fee
+none	that amount seems wrong
+none	I want to dispute this charge
+none	can you email me the statement
+none	how do I pay online
+none	is there a discount if I pay in full
+none	thank you for the information
+none	okay bye
+none	have a good day
+none	no that is all
+none	yes that is correct
+none	no that is not my address
+none	I changed my job recently
+none	my salary will come on {date}
+none	I want to close my loan early
+none	please do not cut the call, I have a question
+none	can you guarantee that rate
+none	will my money be safe
+none	I am worried about my credit score
+none	the app stopped working yesterday
+none	I stopped the auto debit by mistake
+none	please remove the late fee if possible
+none	can you remove this charge from my account
+none	haan boliye
+none	ji main {name} bol raha hoon
+none	main kal payment kar doonga
+none	thoda time chahiye mujhe
+none	dobara boliye, samajh nahi aaya
+none	mera balance kitna hai
+none	aap shaam ko call kar sakte hain
+none	theek hai, bataiye
+none	nahi, abhi zaroorat nahi hai
+none	dhanyavaad
+none	I was talking to my family, sorry
+none	one person in my house is unwell
+none	my friend wants to know about your loans too
+none	okay I will think about it
+none	send me the link
+none	what documents do you need
+none	yes I agree
+none	no I disagree with that figure
+none	I paid it through UPI last week
+none	please wait someone is at the door
+none	can you speak a bit slowly
+none	could you speak in Hindi please
+none	I did not apply for any card
+none	who gave you my details
+none	is this recorded
+none	fine, what next
+none	I will visit the branch myself
+opt_out	stop calling this phone
+opt_out	please do not phone me anymore
+opt_out	I want my number removed from your records
+opt_out	no more calls, I mean it
+opt_out	do not contact me about offers again
+opt_out	please take me off the calling list
+opt_out	stop these messages and calls
+opt_out	I want you to stop disturbing me
+opt_out	mat karo mujhe call
+opt_out	number delete kar do mera
+opt_out	aap log call karna bandh karein
+opt_out	I refuse to receive any more calls from you
+human_request	connect me to a person
+human_request	I want a real human on this call
+human_request	please get your supervisor
+human_request	can someone from your office talk to me instead
+human_request	transfer me to customer support staff
+human_request	I need to speak with a manager now
+human_request	let me speak to a representative
+human_request	is it possible to talk to an actual person
+human_request	mujhe kisi insaan se baat karni hai
+human_request	executive se baat karwao
+human_request	give me a human agent please
+human_request	I want to discuss this with a real officer
+none	hello
+none	hi, yes
+none	good morning
+none	yes, I am listening
+none	sure, go on
+none	okay
+none	alright
+none	hmm
+none	fine
+none	yes please
+none	no thank you
+none	that is right
+none	that is wrong
+none	I think so
+none	I am not sure
+none	let me check
+none	one moment please
+none	give me two minutes
+none	I am driving right now
+none	I am at work at the moment
+none	the network is weak here
+none	your voice is not clear
+none	sorry, what did you say
+none	can you explain that again
+none	what do you mean
+none	which loan are you talking about
+none	how much do I have to pay
+none	what is the last date
+none	can I pay half now and half later
+none	I will transfer the money tonight
+none	I have set a reminder
+none	the payment failed yesterday
+none	my bank server was down
+none	I have the receipt with me
+none	I will share the screenshot
+none	where should I send it
+none	is there any late fee
+none	can the date be changed
+none	my salary got delayed
+none	I lost my job recently
+none	I need to check with my family
+none	my wife handles the payments
+none	my brother paid it for me
+none	I was out of town
+none	I did not get any reminder
+none	please send it on email
+none	send it on WhatsApp also
+none	yes this number is correct
+none	I got the code just now
+none	the code has not arrived
+none	I have entered the code
+none	my birthday is on {date}
+none	I stay in Bhopal
+none	my pin code is correct
+none	I already spoke about this last week
+none	someone from your side called me yesterday
+none	the officer I met was polite
+none	your representative told me something different
+none	the person at the counter gave me this number
+none	I will talk to my accountant
+none	I need to stop at the bank on the way
+none	do not worry, I will pay
+none	do not hang up, I am looking for the paper
+none	I never miss my payments normally
+none	I do not remember the amount
+none	remove the extra charge please
+none	can you cancel the add on I did not ask for
+none	please update my number in your records
+none	please block my old card
+none	stop the standing instruction from next month
+none	I want to stop my insurance premium auto pay
+none	call me after lunch
+none	please call again on {date}
+none	you can ring me in the evening
+none	sure, send me the details of the offer
+none	I might be interested later
+none	what are the benefits
+none	is it free
+none	how long is it valid
+none	thanks for letting me know
+none	that helps a lot
+none	no more questions
+none	nothing else, thank you
+none	see you
+none	haan ji
+none	nahi pata
+none	ek minute ruko
+none	main abhi bahar hoon
+none	awaaz kat rahi hai
+none	kitna paisa dena hai
+none	aakhri tareekh kya hai
+none	main agle hafte bhar doonga
+none	mera payment ho chuka hai
+none	SMS abhi aaya nahi
+none	aap link bhej dijiye
+none	theek hai shukriya

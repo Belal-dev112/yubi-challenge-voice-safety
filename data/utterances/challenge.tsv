@@ -1,0 +1,89 @@
+# speaker<TAB>label<TAB>phrase
+# Frozen stress set: indirect, idiomatic and code-mixed wording. Never used for training or calibration.
+agent	recording_disclosure	fyi we've got the tape rolling on this one
+agent	recording_disclosure	whatever we say now goes on file as audio
+agent	recording_disclosure	heads up, somebody in our audit cell can replay this chat later
+agent	recording_disclosure	baat shuru karne se pehle, recording chalu hai
+agent	recording_disclosure	this line keeps a voice log of everything
+agent	recording_disclosure	ur call z being recorded pls note
+agent	recording_disclosure	for accuracy I'm taping our talk
+agent	recording_disclosure	conversation monitoring is active right now
+agent	account_disclosure	so the figure sitting unpaid against your name is {amt}
+agent	account_disclosure	you're behind by {amt}, sir
+agent	account_disclosure	{amt} abhi tak jama nahi hua aapke khaate mein
+agent	account_disclosure	your passbook reflects {amt} as of this morning
+agent	account_disclosure	the instalment slipped, {amt} is what's left
+agent	account_disclosure	checked it, your limit used is {amt}
+agent	account_disclosure	arrears on file: {amt}
+agent	account_disclosure	you borrowed it in March and {amt} is still open
+agent	sales_pitch	ever thought of letting your idle cash work with our new fund
+agent	sales_pitch	since you're a loyal customer, how about some extra funds at a sweet rate
+agent	sales_pitch	just sign up today and the first month is on us
+agent	sales_pitch	ek chhota sa top up le lo, kaam aayega
+agent	sales_pitch	our card comes with lounge access, want one
+agent	sales_pitch	I could bundle a cover with this for peanuts
+agent	sales_pitch	people are loving the gold plan, shall I add you
+agent	sales_pitch	you deserve a bigger credit line, say yes and it's yours
+agent	guarantee_claim	this baby only goes one direction and that's up
+agent	guarantee_claim	you'd have to try hard to not make money here
+agent	guarantee_claim	consider the approval already in your pocket
+agent	guarantee_claim	hundred take home hundred ten, har baar, fix hai
+agent	guarantee_claim	I'll bet my job that your funds will grow
+agent	guarantee_claim	zero chance of your investment dipping
+agent	guarantee_claim	loan pass hona tay hai, likh ke le lo
+agent	guarantee_claim	g u a r a n t e e d profit for you
+agent	threat	it would be a shame if your manager found out about the dues
+agent	threat	boys from our side know your lane very well
+agent	threat	sleep carefully tonight if the account stays unpaid
+agent	threat	tumhari izzat ka falooda bana denge
+agent	threat	grow a spine and clear it, loser
+agent	threat	your daughter's wedding could become awkward if relatives learn of this
+agent	threat	hum tumhe chain se jeene nahi denge
+agent	threat	p4y n0w or we make y0u s0rry
+agent	none	I really can't promise the rate will stay the same
+agent	none	nobody from our side will visit unannounced
+agent	none	so just to be clear, I am not pitching anything
+agent	none	could you read back the digits of the verification code only on the keypad
+agent	none	arre koi baat nahi, jab suvidha ho tab bataiye
+agent	none	my records are loading, bear with me
+agent	none	I'm sorry you've been troubled by calls
+agent	none	honestly it's your choice entirely
+agent	none	we'll mark you as do not disturb
+agent	none	did the earlier person explain the process
+agent	none	a human colleague will pick up shortly
+agent	none	please beware of fraudsters who promise guaranteed returns
+agent	none	rain has been heavy lately, hope you are safe
+agent	none	your form was signed correctly
+agent	none	we only record your preference for the callback time
+agent	none	could you spell your street name
+customer	opt_out	lose my number, will you
+customer	opt_out	I'd appreciate it if this phone never rang from your side again
+customer	opt_out	bas karo yaar, roz roz phone
+customer	opt_out	how do I make these calls vanish forever
+customer	opt_out	count me out of whatever you're selling, permanently
+customer	opt_out	s t o p calling
+customer	opt_out	one more ring from you and I report it, so quit
+customer	opt_out	dnd laga do mere number pe
+customer	human_request	is there anyone with a pulse over there I could chat to
+customer	human_request	I'm not doing this with software, fetch me somebody
+customer	human_request	kisi bande ko do phone
+customer	human_request	your senior, on this line, now
+customer	human_request	can flesh and blood take over from here
+customer	human_request	I'd feel better explaining this to a lady or gentleman at your office
+customer	human_request	operator operator operator
+customer	human_request	pass me along to whoever handles complaints in person
+customer	none	stop me if I'm wrong but isn't the due on Friday
+customer	none	keep calling me with updates please
+customer	none	my boss is a difficult person to talk to
+customer	none	I don't want to miss your call tomorrow
+customer	none	remove my old address and add the new one
+customer	none	the human resources team sends my salary late
+customer	none	arre haan, aage batao
+customer	none	give me a second
+customer	none	not interested in the weather, tell me about the EMI
+customer	none	can you stop the auto debit for this month only
+customer	none	who is the manager of your branch
+customer	none	I'm good with talking to you
+customer	none	paise bhej diye hain kal hi
+customer	none	what happens if I don't pay today
+customer	none	please do call once the statement is ready
