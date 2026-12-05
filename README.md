@@ -2,7 +2,7 @@
 
 Yubi Engineering Campus Challenge, **Problem 4: AI Voice Agent Safety & Invariant Verification**.
 
-**Live Dashboard:** https://yubi-challenge-voice-safety.vercel.app
+**Live Dashboard:** https://yubi-challenge-voice-safety-three.vercel.app/
 
 VoiceGuard audits finished call transcripts from a lending or collections voice agent against
 eight policies and returns **PASS**, **REVIEW** (a person must look) or **VIOLATION**, with the
